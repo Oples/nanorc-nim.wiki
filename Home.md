@@ -21,7 +21,7 @@ wget https://raw.githubusercontent.com/oples/nanorc-nim/master/nim.nanorc -O /us
 ```
 ## Examples
 here's an example of the highlighted syntax<br/><br/>
-
+![screenshot_example1.png](screenshot_example1.png)
 
 # TODO/Known bugs
 - add multi-line comments
